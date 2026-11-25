@@ -108,7 +108,6 @@ export default function Contact() {
     fontFamily: '"Plus Jakarta Sans", sans-serif',
     fontSize: '1rem',
     color: 'var(--charcoal)',
-    outline: 'none',
     transition: 'border-color 0.2s ease',
   };
 

@@ -558,3 +558,9 @@
     display: none;
   }
 }
+
+/* Contact form: visible keyboard focus (WCAG 2.4.7). The inputs previously set outline:none with no replacement. */
+form[name="contact"] :is(input, select, textarea):focus-visible {
+  outline: 2px solid var(--charcoal);
+  outline-offset: 2px;
+}

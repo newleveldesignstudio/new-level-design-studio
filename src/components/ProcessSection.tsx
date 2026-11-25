@@ -73,7 +73,7 @@ export default function ProcessSection({
                 className="font-serif"
                 style={{
                   fontSize: '3rem',
-                  color: 'var(--silver-grey)',
+                  color: 'var(--muted-text)',
                   opacity: 0.5,
                   lineHeight: 1,
                 }}
