@@ -1,4 +1,4 @@
-import { readConsent, writeConsent, type ConsentChoice } from './consent';
+import { readConsent, writeConsent, CONSENT_KEY, CONSENT_SYNC_EVENT, type ConsentChoice } from './consent';
 
 declare global {
   interface Window {
@@ -112,34 +112,67 @@ function expireGoogleCookies(): void {
 /** True when analytics is currently allowed to send. */
 export const analyticsActive = () => active;
 
-/** Called once at startup: loads the tag only for a visitor who previously accepted. */
-export function initGA4(): void {
-  if (!enabledBuild()) return;
-  if (readConsent() === 'granted') { active = true; loadGa(); initClickTracking(); }
+/** True when this build carries at least one analytics provider (GA4). Drives the footer Cookie Settings control (there is no banner). */
+export const analyticsConfigured = () => enabledBuild();
+
+/** Consent granted: start GA4 (loadGa reduces the address bar to the allowlist before the tag loads). */
+function applyGrant(countCurrentPage: boolean): void {
+  active = true;
+  if (enabledBuild()) {
+    // Re-accepting after a withdrawal: lift the opt-out flag even though the tag script may already be on the page.
+    delete (window as unknown as Record<string, unknown>)[`ga-disable-${GA4_ID}`];
+  }
+  if (enabledBuild()) loadGa();
+  initClickTracking();
+  // The page the visitor is already on is counted once, at the moment of consent.
+  if (countCurrentPage) trackPageView(location.pathname);
 }
 
-/** Banner / Cookie Settings entry point. Returns the choice that took effect. */
+/** Consent withdrawn or never given: stop GA4. Cannot recall requests already sent. */
+function applyDeny(): void {
+  active = false;
+  lastTracked = '';
+  if (GA4_ID) (window as unknown as Record<string, unknown>)[`ga-disable-${GA4_ID}`] = true;
+  expireGoogleCookies();
+  try { sessionStorage.removeItem(ATTRIB_KEY); } catch { /* ignore */ }
+}
+
+/**
+ * Cross-tab sync: the `storage` event fires only in OTHER tabs, so a choice made in one tab is applied in the rest
+ * (grant starts the providers, withdraw stops them) and the banner there is closed.
+ */
+let syncing = false;
+function initConsentSync(): void {
+  if (syncing || typeof window === 'undefined') return;
+  syncing = true;
+  window.addEventListener('storage', (e) => {
+    try {
+      if (e.storageArea !== localStorage || (e.key !== null && e.key !== CONSENT_KEY)) return;
+      if (!analyticsConfigured()) return;
+      const choice = readConsent();
+      if (choice === 'granted') { if (!active) applyGrant(true); } else applyDeny();
+      window.dispatchEvent(new Event(CONSENT_SYNC_EVENT));
+    } catch { /* never break the page */ }
+  });
+}
+
+/** Called once at startup: loads GA4 only for a visitor who previously accepted. */
+export function initGA4(): void {
+  if (!analyticsConfigured()) return;
+  initConsentSync();
+  if (readConsent() === 'granted') applyGrant(false);
+}
+
+/** Footer Cookie Settings entry point (the only way to turn analytics on; no banner or popup exists). */
 export function setAnalyticsConsent(choice: ConsentChoice): void {
   writeConsent(choice);
-  if (choice === 'granted') {
-    if (!enabledBuild()) return;
-    // Re-accepting after a withdrawal: lift the opt-out flag even though the tag script is already on the page.
-    delete (window as unknown as Record<string, unknown>)[`ga-disable-${GA4_ID}`];
-    active = true; loadGa(); initClickTracking();
-    // The page the visitor is already on is counted once, at the moment of consent.
-    trackPageView(location.pathname);
-  } else {
-    active = false;
-    lastTracked = '';
-    if (GA4_ID) (window as unknown as Record<string, unknown>)[`ga-disable-${GA4_ID}`] = true;
-    expireGoogleCookies();
-    try { sessionStorage.removeItem(ATTRIB_KEY); } catch { /* ignore */ }
-  }
+  if (choice === 'granted') { if (analyticsConfigured()) applyGrant(true); } else applyDeny();
 }
 
 /** Safe event helper: no-ops unless the visitor consented and the tag is initialised. Always sends a clean page_location. */
 export function trackEvent(name: string, params?: Record<string, unknown>): void {
-  if (!active || typeof window.gtag !== 'function') return;
+  if (!active) return;
+  if (typeof window.gtag !== 'function') return;
   try { window.gtag('event', name, { ...(params ?? {}), page_location: cleanUrl(), transport_type: 'beacon' }); } catch { /* analytics must never break the page */ }
 }
 
@@ -148,7 +181,7 @@ export function trackEvent(name: string, params?: Record<string, unknown>): void
  * Client-side route changes are NOT sent as page_view from here: the GA4 stream's Enhanced Measurement
  * "Page changes based on browser history events" already emits exactly one page_view per router navigation
  * (its address-bar URL is clean, see sanitizeAddressBar). Sending ours too would double-count every navigation.
- * ponytail: if that stream setting is ever turned off, pass sendPageView=true for route changes (see ConsentBanner RouteTracker).
+ * ponytail: if that stream setting is ever turned off, pass sendPageView=true for route changes (see AnalyticsRouteTracker).
  */
 let lastTracked = '';
 export function trackPageView(pathname: string, sendPageView = true): void {
@@ -209,3 +242,7 @@ export function trackLead(service: string): void {
   trackEvent('generate_lead', { form: 'contact', service: service || 'not-selected', ...readAttrib() });
 }
 export function resetFormStart(): void { formStartSent = false; }
+/** Contact-form submission failure (non-OK response or network error). Reason/status only; never form contents. Sent to GA4. */
+export function trackSubmitFailed(reason: 'http_error' | 'network_error', status?: number): void {
+  try { trackEvent('contact_form_submit_failed', { form: 'contact', reason, ...(status ? { status } : {}) }); } catch { /* never interrupt the form */ }
+}

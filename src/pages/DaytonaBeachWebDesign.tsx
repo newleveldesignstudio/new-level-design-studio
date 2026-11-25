@@ -3,8 +3,8 @@ import LocalLandingPage from '@/components/LocalLandingPage';
 import type { LocalPageConfig } from '@/components/LocalLandingPage';
 
 const config: LocalPageConfig = {
-  seoTitle: 'Daytona Beach Website Design | NLDS',
-  seoDescription: 'Website design for Daytona Beach businesses that need to stand out fast — mobile-first, trust-building sites for a competitive market.',
+  seoTitle: 'Daytona Beach Website Design for Local Businesses | NLDS',
+  seoDescription: 'Mobile-first website design for Daytona Beach businesses, from a Port Orange studio. See labelled concept builds, packages and a free website review.',
   canonical: 'https://newlvlstudio.com/daytona-beach-website-design',
   citySlug: 'daytona-beach',
   breadcrumbName: 'Daytona Beach Website Design',

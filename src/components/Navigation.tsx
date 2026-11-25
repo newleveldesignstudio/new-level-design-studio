@@ -189,13 +189,8 @@ export default function Navigation() {
       const panelFocusable = Array.from(
         panel.querySelectorAll<HTMLElement>('a[href], button:not([disabled])')
       ).filter((el) => el.offsetParent !== null);
-      // The fixed analytics-consent card sits outside the menu panel; keep its buttons in the Tab cycle so keyboard users can answer it.
-      const consentFocusable = Array.from(
-        document.querySelectorAll<HTMLElement>('.nlds-consent a[href], .nlds-consent button:not([disabled])')
-      ).filter((el) => el.offsetParent !== null);
-      const focusable = [toggle, ...panelFocusable, ...consentFocusable];
-      // Drive the cycle explicitly (toggle → menu → consent card → toggle): the consent card is far from the menu in DOM order,
-      // so relying on native order at the ends would leak focus into the page behind the overlay.
+      const focusable = [toggle, ...panelFocusable];
+      // Drive the cycle explicitly (toggle → menu → toggle) so Tab at either end cannot leak focus into the page behind the overlay.
       e.preventDefault();
       const idx = focusable.indexOf(document.activeElement as HTMLElement);
       const next = e.shiftKey
@@ -559,8 +554,6 @@ export default function Navigation() {
           >
             <div
               className="min-h-screen flex flex-col items-center justify-center pt-28 pb-16 px-6"
-              /* keep the last menu items scrollable above the fixed analytics-consent card (height published by ConsentBanner) */
-              style={{ paddingBottom: 'max(4rem, calc(var(--nlds-consent-h, 0px) + 1.5rem))' }}
             >
               <motion.div
                 className="flex flex-col items-center w-full max-w-sm"

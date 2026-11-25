@@ -64,7 +64,7 @@ export default function Services() {
   return (
     <div>
       <SEO
-        title="Website Design & Brand Support Services | NLDS"
+        title="Website Design & Care for Volusia Businesses | NLDS"
         description="Website design, redesign, care, brand direction, and copy & visual support for local businesses in Port Orange, Daytona Beach, and Volusia County."
         canonical="https://newlvlstudio.com/services"
         jsonLd={[

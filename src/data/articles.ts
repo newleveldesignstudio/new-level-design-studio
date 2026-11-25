@@ -76,7 +76,7 @@ A full website visual upgrade doesn't require a redesign or a rebrand. In most c
 
 That means a compelling hero image that represents your service or business in its best light, service section images that are visually consistent and professionally styled, lifestyle imagery that speaks to the experience of working with you or visiting your business, and supporting imagery throughout the site that maintains quality and brand consistency.
 
-A stronger visual impression matters most when it's connected to the website itself. The goal isn't just better images — it's a clearer, more credible website that helps customers understand the business and feel comfortable reaching out. New Level Design Studio builds those websites directly — Starter, Core, and Pro Website packages, each built around a stronger first impression and a clearer path to contact. You can see this approach applied to real local-business industries in our [selected work](/works/). The result is a website that looks like a business worth contacting — not one that looks like it was built in a weekend and forgotten.
+A stronger visual impression matters most when it's connected to the website itself. The goal isn't just better images — it's a clearer, more credible website that helps customers understand the business and feel comfortable reaching out. New Level Design Studio builds those websites directly — Website Launch, Core, and Pro Website packages, each built around a stronger first impression and a clearer path to contact. You can see this approach applied to real local-business industries in our [selected work](/works/). The result is a website that looks like a business worth contacting — not one that looks like it was built in a weekend and forgotten.
 
 For businesses in Port Orange, Daytona Beach, and across Volusia County and Central Florida, a website that converts better is one of the highest-return marketing investments available. The potential customer who lands on your site and calls you instead of going back to Google is revenue that was already on its way to you — it just needed your website to close the deal.
 
@@ -1314,7 +1314,7 @@ The cheapest providers typically deliver template-quality work that doesn't diff
 
 ## What New Level Design Studio Charges
 
-New Level Design Studio publishes pricing openly on the [Packages page](/packages/). Packages cover Starter, Core, and Pro Website builds and Website Care plans, with support like Brand Direction, Local SEO Structure, and Website Copy & Visual Support scoped individually.
+New Level Design Studio publishes pricing openly on the [Packages page](/packages/). Packages cover Website Launch, Core, and Pro Website builds and Website Care plans, with support like Brand Direction, Local SEO Structure, and Website Copy & Visual Support scoped individually.
 
 Every package shows exactly what's included, no hidden fees, no quote-only pricing.
 
@@ -2835,7 +2835,7 @@ None of this makes a low-cost option a scam. It just means the quote is for a sm
 
 In practice, these four layers usually land in a few recognizable tiers. For reference, here's roughly how it breaks down for a project like ours:
 
-- **Starter Website** (starting at $499) covers a focused, mobile-responsive one-page site — essential sections, a working contact flow, and basic SEO. A solid fit for the "simple site is enough" scenario above.
+- **Website Launch Package** (starting at $499) covers a focused, mobile-responsive one-page site — essential sections, a working contact flow, and basic SEO. A solid fit for the "simple site is enough" scenario above.
 - **Core Website** (starting at $899) is a stronger multi-section site with local SEO-friendly structure, a more refined visual system, and a clearer conversion flow.
 - **Pro Website** (starting at $1,499) is a larger, multi-page site with a premium editorial layout, full SEO-ready structure, and space to highlight reviews — built for the "needs a stronger, multi-page site" scenario above.
 - **Website Care** (starting at $99/mo) is what happens after launch — ongoing attention to quality, visibility, and trust, so the site doesn't quietly go stale the way a lot of "set it and forget it" websites do.
@@ -2942,7 +2942,7 @@ The site might technically exist, but it does not help the business show up with
 
 New Level Design Studio keeps [website packages](/packages/) structured around what the business actually needs.
 
-A smaller business may only need a clean Starter Website to get a professional presence online. A more established business may need a Core Website with stronger structure, service clarity, and local search basics. A business that needs a more complete website may need a Pro Website with multiple pages, stronger visuals, local SEO support, and a more refined conversion path.
+A smaller business may only need a clean Website Launch Package to get a professional presence online. A more established business may need a Core Website with stronger structure, service clarity, and local search basics. A business that needs a more complete website may need a Pro Website with multiple pages, stronger visuals, local SEO support, and a more refined conversion path.
 
 The goal is not to oversell the biggest option. The goal is to match the website to the business, the competition, and the trust gap customers see online.
 

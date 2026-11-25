@@ -2,6 +2,8 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useReducedMotion } from 'framer-motion';
 import { fadeUp } from '@/lib/motion';
+import { analyticsConfigured } from '@/lib/analytics';
+import AnalyticsSettingsPanel, { ANALYTICS_PANEL_ID } from '@/components/AnalyticsSettingsPanel';
 import { EXTERNAL_LINKS } from '@/lib/links';
 import { FOOTER_SOCIAL_LINKS } from '@/lib/socialLinks';
 import { PRIMARY_SERVICES, SUPPORTING_CAPABILITIES } from '@/data/serviceTerminology';
@@ -36,7 +38,7 @@ const localLinks = [
   { text: 'Central Florida Local Business Websites', href: '/central-florida-website-design/' },
 ];
 
-const ANALYTICS_ENABLED = !!(import.meta.env.VITE_GA4_ID as string | undefined)?.startsWith('G-');
+const ANALYTICS_ENABLED = analyticsConfigured();
 
 const legalLinks = [
   { text: 'Privacy Policy', href: '/privacy/' },
@@ -80,6 +82,7 @@ function IconShield() {
 export default function Footer() {
   const [localOpen, setLocalOpen] = useState(false);
   const [legalOpen, setLegalOpen] = useState(false);
+  const [analyticsOpen, setAnalyticsOpen] = useState(false);
   const shouldReduceMotion = useReducedMotion();
 
   const mutedLink: React.CSSProperties = {
@@ -379,16 +382,6 @@ export default function Footer() {
                           {link.text}
                         </Link>
                       ))}
-                      {ANALYTICS_ENABLED && (
-                        <button
-                          type="button"
-                          className="font-sans transition-colors duration-200"
-                          style={{ ...mutedLink, background: 'none', border: 0, padding: 0, textAlign: 'left', cursor: 'pointer' }}
-                          onClick={() => window.dispatchEvent(new Event('nlds:open-consent'))}
-                        >
-                          Cookie Settings
-                        </button>
-                      )}
                     </div>
                   </div>
                 </div>
@@ -435,6 +428,18 @@ export default function Footer() {
                           {link.text}
                         </Link>
                       ))}
+                      {ANALYTICS_ENABLED && (
+                        <button
+                          type="button"
+                          className="font-sans transition-colors duration-200"
+                          style={{ ...mutedLink, background: 'none', border: 0, padding: 0, textAlign: 'left', cursor: 'pointer' }}
+                          onClick={() => setAnalyticsOpen((v) => !v)}
+                          aria-expanded={analyticsOpen}
+                          aria-controls={ANALYTICS_PANEL_ID}
+                        >
+                          Cookie Settings
+                        </button>
+                      )}
                     </div>
                   </div>
                 </div>
@@ -443,6 +448,9 @@ export default function Footer() {
             </div>
           </div>
         </div>
+
+        {/* Inline analytics preference: normal flow, opened only by the footer "Cookie Settings" button (never a popup) */}
+        {ANALYTICS_ENABLED && analyticsOpen && <AnalyticsSettingsPanel />}
 
         {/* Bottom copyright row */}
         <motion.div

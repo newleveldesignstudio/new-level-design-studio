@@ -12,7 +12,7 @@ export const PRIMARY_SERVICES = [
 export type PrimaryService = (typeof PRIMARY_SERVICES)[number];
 
 export const WEBSITE_PACKAGES = [
-  'Starter Website',
+  'Website Launch Package',
   'Core Website',
   'Pro Website',
 ] as const;
@@ -47,7 +47,7 @@ export const CONTACT_SERVICE_OPTIONS: readonly ContactServiceOption[] = [
   { value: 'free-website-review', label: 'Free Website Review' },
   { value: 'leadstrike', label: 'LeadStrike / Lead Response' },
   { value: 'business-workflows', label: 'Business Workflow or Process Problem' },
-  { value: 'starter-website', label: 'Starter Website' },
+  { value: 'starter-website', label: 'Website Launch Package' },
   { value: 'core-website', label: 'Core Website' },
   { value: 'pro-website', label: 'Pro Website' },
   { value: 'website-redesign', label: 'Website Redesign' },

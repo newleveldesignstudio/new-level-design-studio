@@ -8,7 +8,7 @@ import { staggerContainer, fadeUp } from '@/lib/motion';
 import { EXTERNAL_LINKS } from '@/lib/links';
 import { SOCIAL_LINKS } from '@/lib/socialLinks';
 import { CONTACT_SERVICE_OPTIONS } from '@/data/serviceTerminology';
-import { trackFormStart, trackLead } from '@/lib/analytics';
+import { trackFormStart, trackLead, trackSubmitFailed } from '@/lib/analytics';
 
 type FormStatus = 'idle' | 'submitting' | 'success' | 'error';
 
@@ -37,6 +37,11 @@ export default function Contact() {
   const isRealtorService = formData.service === 'realtor-website' || formData.service === 'listing-mls-support';
   const [status, setStatus] = useState<FormStatus>('idle');
   const inFlight = useRef(false); // blocks a second submit before React re-renders the disabled button
+  // One random reference per logical inquiry: kept across failed attempts/retries so Netlify duplicates can be recognised, replaced after a
+  // confirmed success so a second inquiry in the same visit is not mistaken for a duplicate. In memory only: never written to cookies,
+  // localStorage or sessionStorage, never sent to analytics, so it cannot follow a visitor across sessions.
+  const newSubmissionId = () => (typeof crypto !== 'undefined' && 'randomUUID' in crypto ? crypto.randomUUID() : `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 10)}`);
+  const submissionId = useRef(newSubmissionId());
   const shouldReduceMotion = useReducedMotion();
 
   const formRef = useScrollReveal<HTMLDivElement>({ y: 30, duration: 0.6, stagger: 0.08, start: 'top 80%', childSelector: '.form-field' });
@@ -54,6 +59,8 @@ export default function Contact() {
         headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
         body: new URLSearchParams({
           'form-name': 'contact',
+          'submission-id': submissionId.current,
+          'form-page': window.location.pathname,
           name: formData.name,
           'business-name': formData.businessName,
           email: formData.email,
@@ -72,6 +79,7 @@ export default function Contact() {
 
       if (response.ok) {
         trackLead(formData.service);
+        submissionId.current = newSubmissionId();
         setStatus('success');
         setFormData({
           name: '', businessName: '', email: '', phone: '', website: '', service: '', message: '',
@@ -80,10 +88,12 @@ export default function Contact() {
       } else {
         console.error(`Netlify Forms submission failed: HTTP ${response.status}`, await response.text().catch(() => ''));
         setStatus('error');
+        trackSubmitFailed('http_error', response.status);
       }
     } catch (err) {
       console.error('Netlify Forms submission error:', err);
       setStatus('error');
+      trackSubmitFailed('network_error');
     } finally {
       inFlight.current = false;
     }

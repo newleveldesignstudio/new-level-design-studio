@@ -10,7 +10,7 @@ const LAST_UPDATED = 'November 7, 2026';
 const sections = [
   {
     title: 'Information We Collect',
-    body: 'We collect information you provide directly to us, such as your name, email address, phone number, and business details when you fill out our contact form or engage our services. We may also collect information about how you use our website through cookies and analytics tools.',
+    body: 'We collect information you provide directly to us, such as your name, email address, phone number, and business details when you fill out our contact form or engage our services. We may also collect information about how you use our website through cookies and analytics tools. When you send an inquiry through the contact form, we also store the page you sent it from and a random reference number that helps us avoid duplicate records; neither is used to track you across sessions.',
   },
   {
     title: 'How We Use Information',
