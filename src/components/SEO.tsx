@@ -83,7 +83,7 @@ export default function SEO({
  * decision (2026-07-06), not a missing-SEO defect. Use areaServed,
  * locality, region, and service-area signals instead.
  */
-export function localBusinessSchema(): Record<string, unknown> {
+export function localBusinessSchema(overrides: Record<string, unknown> = {}): Record<string, unknown> {
   return {
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
@@ -182,6 +182,7 @@ export function localBusinessSchema(): Record<string, unknown> {
       name: 'Michael Vail',
       url: 'https://newlvlstudio.com/michael-vail/',
     },
+    ...overrides,
   };
 }
 

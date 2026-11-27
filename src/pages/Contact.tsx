@@ -503,7 +503,7 @@ export default function Contact() {
                   Port Orange, FL 32127
                 </p>
                 <p className="font-sans mt-2" style={{ fontSize: '0.875rem', color: 'var(--muted-text)' }}>
-                  Daytona Beach, Volusia County &amp; Central Florida
+                  Serving Port Orange • Daytona Beach • Ormond Beach • New Smyrna Beach • Palm Coast • Melbourne • Volusia County • Flagler County • Brevard County • Central Florida
                 </p>
                 <a
                   href={EXTERNAL_LINKS.googleBusinessProfile}
@@ -521,7 +521,7 @@ export default function Contact() {
               <div className="mt-4" style={{ padding: 24, backgroundColor: 'var(--bg-soft)', border: '1px solid var(--border-color)' }}>
                 <p className="eyebrow">SERVICE AREA</p>
                 <div className="mt-3 flex flex-wrap" style={{ gap: 8 }}>
-                  {['Port Orange', 'Daytona Beach', 'Ormond Beach', 'New Smyrna Beach', 'Volusia County', 'Central Florida'].map((area) => (
+                  {['Port Orange', 'Daytona Beach', 'Ormond Beach', 'New Smyrna Beach', 'Palm Coast', 'Melbourne', 'Volusia County', 'Flagler County', 'Brevard County', 'Central Florida'].map((area) => (
                     <span
                       key={area}
                       className="font-sans"
@@ -545,7 +545,7 @@ export default function Contact() {
                   New Level Design Studio
                 </p>
                 <p className="font-sans mt-2" style={{ fontSize: '0.875rem', color: 'var(--muted-text)', lineHeight: 1.6 }}>
-                  Websites, lead-response systems, and practical workflows for local businesses across Volusia County.
+                  Websites, lead-response systems, and practical workflows for local businesses across Volusia, Flagler, and Brevard counties.
                 </p>
                 <p className="font-sans mt-3" style={{ fontSize: '0.875rem', color: 'var(--muted-text)' }}>
                   You'll receive a response within one business day.

@@ -200,7 +200,7 @@ export default function Footer() {
                   margin: 0,
                 }}
               >
-                PORT ORANGE · DAYTONA BEACH · VOLUSIA COUNTY
+                Daytona Beach, Volusia, Flagler, and Brevard counties, and Central Florida.
               </p>
               <em
                 className="font-serif"
@@ -463,7 +463,7 @@ export default function Footer() {
             className="font-sans"
             style={{ fontSize: '0.75rem', letterSpacing: '0.1em', color: 'var(--muted-text)' }}
           >
-            Port Orange • Daytona Beach • Volusia County
+            Daytona Beach, Volusia, Flagler, and Brevard counties, and Central Florida.
           </p>
         </motion.div>
 

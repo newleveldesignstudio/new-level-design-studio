@@ -638,7 +638,7 @@ export default function Works() {
       {/* Final CTA */}
       <FinalCTA
         heading="Have a Project in Mind?"
-        body="We work with local businesses across Volusia County. Tell us what you are building and we will see how we can help."
+        body="We work with local businesses across Volusia, Flagler, and Brevard counties. Tell us what you are building and we will see how we can help."
         buttonText="Discuss Your Website"
       />
     </div>
