@@ -554,7 +554,7 @@ export default function Home() {
                 Clear Scope &amp; Pricing
               </h3>
               <p className="font-sans mt-3" style={{ fontSize: '0.875rem', color: 'var(--muted-text)', lineHeight: 1.6 }}>
-                Starter, Core, and Pro Website packages make it clear what you're getting and what it costs.
+                Website Launch, Core, and Pro Website packages make it clear what you're getting and what it costs.
               </p>
             </div>
             <div style={{ borderTop: '1px solid var(--silver-grey)', paddingTop: 24 }}>
@@ -998,7 +998,7 @@ export default function Home() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-10">
             {[
               {
-                name: 'Starter Website',
+                name: 'Website Launch Package',
                 price: '$499',
                 note: 'Starting at',
                 fit: 'A clean one-page website for a new or small local business.',
@@ -1060,6 +1060,13 @@ export default function Home() {
             <Link to="/packages/" className="btn-primary">View All Packages</Link>
             <p className="font-sans" style={{ fontSize: '0.8125rem', color: 'var(--muted-text)' }}>
               Every build includes launch support and First 90 Days check-ins.
+            </p>
+            <p className="font-sans" style={{ fontSize: '0.8125rem', color: 'var(--muted-text)' }}>
+              Starting with visuals?{' '}
+              <Link to="/starter-pack/" style={{ textDecoration: 'underline', textUnderlineOffset: 3 }}>
+                See the $129 Visual Starter Pack
+              </Link>
+              .
             </p>
           </div>
           <div

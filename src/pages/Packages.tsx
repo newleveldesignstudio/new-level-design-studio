@@ -10,7 +10,7 @@ import './Packages.css';
 const faqs = [
   {
     q: 'Which website package should I start with?',
-    a: 'If your business needs a fast, credible first impression, start with Starter Website ($499). If you need stronger service pages, local SEO structure, and a clearer path from visitor to inquiry, Core Website ($899) is the right fit. Pro Website ($1,499) is for businesses that want a complete, conversion-focused web presence with full service pages, stronger SEO structure, and launch-ready polish.',
+    a: 'If your business needs a fast, credible first impression, start with Website Launch Package ($499). If you need stronger service pages, local SEO structure, and a clearer path from visitor to inquiry, Core Website ($899) is the right fit. Pro Website ($1,499) is for businesses that want a complete, conversion-focused web presence with full service pages, stronger SEO structure, and launch-ready polish.',
   },
   {
     q: 'Can packages be customized?',
@@ -30,7 +30,7 @@ const faqs = [
   },
   {
     q: 'What does "SEO" mean in each package?',
-    a: 'Website packages include on-page SEO work at different levels. Starter Website ($499) includes basic SEO structure — page titles, meta descriptions, and header tags. Core Website ($899) adds local SEO-friendly structure — location-targeted pages and service area copy. Pro Website ($1,499) includes full SEO-ready structure — schema markup, optimized page hierarchy, and content built to rank locally. None of these are SEO management services — they are one-time structural setups included at launch.',
+    a: 'Website packages include on-page SEO work at different levels. Website Launch Package ($499) includes basic SEO structure — page titles, meta descriptions, and header tags. Core Website ($899) adds local SEO-friendly structure — location-targeted pages and service area copy. Pro Website ($1,499) includes full SEO-ready structure — schema markup, optimized page hierarchy, and content built to rank locally. None of these are SEO management services — they are one-time structural setups included at launch.',
   },
   {
     q: 'Do you guarantee search engine rankings?',
@@ -158,8 +158,8 @@ export default function Packages() {
   return (
     <div className="packages-page" ref={pageRef}>
       <SEO
-        title="Website Packages for Local Businesses | NLDS"
-        description="Starter, Core, and Pro website packages for local businesses across Volusia, Flagler, and Brevard counties — from $499, with Website Care after launch."
+        title="Website Packages from $499 for Local Businesses | NLDS"
+        description="Website Launch, Core, and Pro packages for local businesses across Volusia, Flagler, and Brevard counties — from $499, with Website Care after launch."
         canonical="https://newlvlstudio.com/packages"
         jsonLd={{
           '@context': 'https://schema.org',
@@ -232,7 +232,7 @@ export default function Packages() {
 
         <div className="gg">
           {[
-            { gn: 'Need a professional website fast', ga: '→ Starter Website ($499)' },
+            { gn: 'Need a professional website fast', ga: '→ Website Launch Package ($499)' },
             { gn: 'Need stronger service pages and local SEO structure', ga: '→ Core Website ($899)' },
             { gn: 'Need a full, conversion-focused web presence', ga: '→ Pro Website ($1,499)' },
             { gn: 'Need ongoing support after launch', ga: '→ Website Care ($99/mo)' },
@@ -266,7 +266,7 @@ export default function Packages() {
         <div className="tg">
           <div className="tc">
             <div className="ti">01</div>
-            <div className="tn">Starter Website</div>
+            <div className="tn">Website Launch Package</div>
             <p className="tbf">A focused one-page website for a small local business that needs a stronger online presence without overbuilding. Best for new businesses, solo operators, and small service providers replacing a weak DIY page.</p>
             <div className="pb">
               <div className="pd">
@@ -287,7 +287,7 @@ export default function Packages() {
             </ul>
             <p className="tcx">Not for large multi-page sites, or advanced booking, portals, memberships, and complex functionality. Copy and imagery may require your input.</p>
             <Link to="/contact/" className="cc outline">
-              Start With Starter
+              Start With Website Launch
             </Link>
           </div>
 
@@ -348,7 +348,7 @@ export default function Packages() {
         </div>
 
         <div className="sales-line fade-in">
-          <strong>Starter</strong> gets you online. <strong>Core</strong> strengthens credibility.{' '}
+          <strong>Website Launch</strong> gets you online. <strong>Core</strong> strengthens credibility.{' '}
           <strong>Pro</strong> gives your business a sharper web presence built around trust, clarity,
           and action.
         </div>
@@ -389,8 +389,8 @@ export default function Packages() {
           <div className="decision-grid fade-in">
             {[
               {
-                name: 'Starter Website',
-                eyebrow: 'Choose Starter if',
+                name: 'Website Launch Package',
+                eyebrow: 'Choose Website Launch if',
                 copy: 'You need a clean one-page website that makes your business look credible and gives people a simple way to contact you.',
                 bestFor: 'New businesses, solo operators, simple service businesses, or replacing a weak DIY page.',
                 note: 'Best when the goal is a stronger basic presence, not a large website system.',
@@ -652,7 +652,7 @@ export default function Packages() {
           <p className="sl">Scope boundary</p>
           <h2 className="quote-heading">What Requires a Custom Quote</h2>
           <p className="quote-sub">
-            Starter, Core, and Pro cover complete, professional websites — not unlimited scope. These are quoted separately:
+            Website Launch, Core, and Pro cover complete, professional websites — not unlimited scope. These are quoted separately:
           </p>
           <div className="quote-grid fade-in">
             {[

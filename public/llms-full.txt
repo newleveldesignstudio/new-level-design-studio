@@ -84,7 +84,7 @@ All prices are starting points. Final pricing depends on project scope, page cou
 
 | Package | Starting Price | Notes |
 |---------|---------------|-------|
-| Starter Website | $499 | Basic SEO structure — titles, meta descriptions, header tags |
+| Website Launch Package | $499 | Basic SEO structure — titles, meta descriptions, header tags |
 | Core Website | $899 | Local SEO-friendly — location-targeted pages, service area copy |
 | Pro Website | $1,499 | Full SEO-ready — schema markup, optimized page hierarchy, local content |
 

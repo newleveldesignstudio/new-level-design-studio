@@ -3,8 +3,8 @@ import LocalLandingPage from '@/components/LocalLandingPage';
 import type { LocalPageConfig } from '@/components/LocalLandingPage';
 
 const config: LocalPageConfig = {
-  seoTitle: 'Central Florida Website Design | NLDS',
-  seoDescription: 'Website design for growing Central Florida businesses — clean, credible sites built for local visibility and real inquiries.',
+  seoTitle: 'Central Florida Website Design for Local Businesses | NLDS',
+  seoDescription: 'Website design for growing Central Florida businesses, from a Port Orange studio: clear, credible sites built for local visibility and real inquiries.',
   canonical: 'https://newlvlstudio.com/central-florida-website-design',
   citySlug: 'central-florida',
   breadcrumbName: 'Central Florida Local Business Websites',

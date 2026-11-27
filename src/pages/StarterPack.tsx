@@ -213,7 +213,7 @@ export default function StarterPack() {
     <div ref={pageRef} className="starter-pack-page">
       <SEO
         title="$129 Visual Starter Pack for Local Businesses | NLDS"
-        description="A focused starter offer for local businesses that need essential brand visuals and online presence assets."
+        description="A $129 starter offer for local businesses that need essential brand visuals and online presence assets. See what is included and how it works."
         canonical="https://newlvlstudio.com/starter-pack"
         jsonLd={breadcrumbSchema([{ name: 'Home', url: 'https://newlvlstudio.com/' }, { name: 'Packages', url: 'https://newlvlstudio.com/packages/' }, { name: 'Visual Starter Pack', url: 'https://newlvlstudio.com/starter-pack/' }])}
       />

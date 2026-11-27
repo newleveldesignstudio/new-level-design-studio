@@ -358,6 +358,8 @@ async function prerender() {
     let sitemap = readFileSync(sitemapPath, 'utf8');
     // Add trailing slash to any loc URL that doesn't already end with /
     sitemap = sitemap.replace(/(https:\/\/newlvlstudio\.com\/[^<]*[^/])<\/loc>/g, '$1/</loc>');
+    // Google ignores <changefreq> and <priority>; the plugin writes identical values for every URL, so drop them.
+    sitemap = sitemap.replace(/\s*<changefreq>[^<]*<\/changefreq>/g, '').replace(/\s*<priority>[^<]*<\/priority>/g, '');
     // Replace the plugin's single build-time <lastmod> (identical for every URL) with evidence-based per-URL dates, or none.
     const locs = [...sitemap.matchAll(/<loc>https:\/\/newlvlstudio\.com([^<]*)<\/loc>/g)].map((m) => m[1]);
     sitemap = applyLastmod(sitemap, buildLastmodMap(locs));

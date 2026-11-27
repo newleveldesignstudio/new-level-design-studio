@@ -6,6 +6,8 @@
 export const CONSENT_KEY = 'nlds-analytics-consent';
 export const CONSENT_VERSION = 1;
 export type ConsentChoice = 'granted' | 'denied';
+/** Fired on this window after another tab changed the stored choice (see analytics.ts initConsentSync; AnalyticsSettingsPanel listens). */
+export const CONSENT_SYNC_EVENT = 'nlds:consent-sync';
 
 /** Pure: parses a stored value. Only an explicit grant for the current version counts as granted. */
 export function parseConsent(raw: string | null): ConsentChoice | null {

@@ -45,7 +45,7 @@ Website packages:
 
 | Package | Description |
 |---------|-------------|
-| Starter Website | Entry-level custom website, $499 starting |
+| Website Launch Package | Entry-level custom website, $499 starting |
 | Core Website | Multi-section website with local SEO-friendly structure, $899 starting |
 | Pro Website | Full multi-page site with SEO-ready structure, $1,499 starting |
 
@@ -65,7 +65,7 @@ Supporting capabilities:
 
 | Package | Starting Price |
 |---------|---------------|
-| Starter Website | $499 |
+| Website Launch Package | $499 |
 | Core Website | $899 |
 | Pro Website | $1,499 |
 | Website Care | $99/month |

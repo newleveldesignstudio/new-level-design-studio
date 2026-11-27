@@ -64,7 +64,7 @@ export default function Services() {
   return (
     <div>
       <SEO
-        title="Website Design & Brand Support Services | NLDS"
+        title="Website Design & Care in Volusia, Flagler & Brevard | NLDS"
         description="Website design, redesign, care, brand direction, and copy & visual support for local businesses across Volusia, Flagler, and Brevard counties."
         canonical="https://newlvlstudio.com/services"
         jsonLd={[
