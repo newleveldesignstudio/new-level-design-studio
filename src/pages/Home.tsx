@@ -197,25 +197,7 @@ export default function Home() {
         title="New Level Design Studio | Websites, Lead Systems & Business Workflows"
         description="New Level Design Studio helps local businesses improve their websites, lead response, and everyday workflows with practical systems built around real business problems."
         canonical="https://newlvlstudio.com/"
-        jsonLd={[
-          localBusinessSchema({
-            description:
-              'Premium websites, Website Redesign, Website Care, Brand Direction, and Website Copy & Visual Support for local businesses across Volusia, Flagler, and Brevard counties, from a Port Orange, Florida studio.',
-            areaServed: [
-              'Port Orange',
-              'Daytona Beach',
-              'Ormond Beach',
-              'New Smyrna Beach',
-              'Palm Coast',
-              'Melbourne',
-              'Volusia County',
-              'Flagler County',
-              'Brevard County',
-              'Central Florida',
-            ],
-          }),
-          websiteSchema(),
-        ]}
+        jsonLd={[localBusinessSchema(), websiteSchema()]}
       />
       {/* Video hero */}
       <VideoHero />

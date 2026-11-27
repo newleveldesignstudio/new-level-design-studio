@@ -163,7 +163,7 @@ export default function ConceptCaseStudy(p: ConceptCaseStudyProps) {
 
       <FinalCTA
         heading="Want This for Your Business?"
-        body="New Level Design Studio builds websites for local service businesses across Port Orange, Daytona Beach, and Volusia County. Tell us what you need."
+        body="New Level Design Studio builds websites for local service businesses across Volusia, Flagler, and Brevard counties. Tell us what you need."
         buttonText="Discuss Your Website"
         buttonTo="/contact/"
       />

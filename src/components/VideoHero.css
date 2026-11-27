@@ -52,6 +52,11 @@
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.7);
   margin-bottom: 12px;
+  line-height: 1.7;
+}
+
+.vh-eyebrow span {
+  display: block;
 }
 
 .vh-headline {
@@ -194,5 +199,12 @@
     background-image: url('/videos/homepage-hero-local-favorite-poster-nlds-v2.jpg');
     background-size: cover;
     background-position: center;
+  }
+}
+
+@media (max-width: 340px) {
+  .vh-eyebrow {
+    font-size: 0.625rem;
+    letter-spacing: 0.1em;
   }
 }

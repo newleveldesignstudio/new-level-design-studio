@@ -332,7 +332,7 @@ export default function WorkTheGroomingForge() {
 
       <FinalCTA
         heading="Want This for Your Barbershop?"
-        body="New Level Design Studio builds websites for local barbershops and salons across Port Orange, Daytona Beach, and Volusia County. Tell us what you need."
+        body="New Level Design Studio builds websites for local barbershops and salons across Volusia, Flagler, and Brevard counties. Tell us what you need."
         buttonText="Start a Website Project"
         buttonTo="/contact/"
       />

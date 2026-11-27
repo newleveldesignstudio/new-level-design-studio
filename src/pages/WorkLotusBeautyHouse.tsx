@@ -321,7 +321,7 @@ export default function WorkLotusBeautyHouse() {
 
       <FinalCTA
         heading="Want This for Your Salon?"
-        body="New Level Design Studio builds websites for local hair and nail salons across Port Orange, Daytona Beach, and Volusia County. Tell us what you need."
+        body="New Level Design Studio builds websites for local hair and nail salons across Volusia, Flagler, and Brevard counties. Tell us what you need."
         buttonText="Start a Website Project"
         buttonTo="/contact/"
       />

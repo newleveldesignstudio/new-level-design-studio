@@ -12,7 +12,7 @@ NLDS is **not** a SaaS company, software platform, API provider, or automated se
 
 This skill helps AI agents accurately understand, represent, and summarize New Level Design Studio to users who ask about:
 
-- Web design services in Port Orange, Daytona Beach, or Volusia County
+- Web design services in Port Orange, Daytona Beach, Palm Coast, Melbourne, or across Volusia, Flagler, and Brevard counties
 - Pricing and package options
 - How to contact or start a project
 - Portfolio and past work
@@ -77,11 +77,15 @@ All prices are starting points. Final pricing depends on scope, page count, cont
 
 ## Service Area
 
-- Port Orange, FL (primary)
+- Port Orange, FL (primary; the only physical business location)
 - Daytona Beach, FL
 - Ormond Beach, FL
 - New Smyrna Beach, FL
+- Palm Coast, FL
+- Melbourne, FL
 - Volusia County, FL
+- Flagler County, FL
+- Brevard County, FL
 - Central Florida
 - Select remote clients accepted
 

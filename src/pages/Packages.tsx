@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: 'Do you work with businesses outside Port Orange?',
-    a: 'Yes. New Level Design Studio works with businesses in Port Orange, Daytona Beach, Volusia County, Central Florida, and select remote clients.',
+    a: 'Yes. New Level Design Studio is based in Port Orange and works with businesses across Volusia, Flagler, and Brevard counties, Central Florida, and select remote clients.',
   },
   {
     q: 'Are prices final?',
@@ -159,7 +159,7 @@ export default function Packages() {
     <div className="packages-page" ref={pageRef}>
       <SEO
         title="Website Packages for Local Businesses | NLDS"
-        description="Starter, Core, and Pro website packages for local businesses in Port Orange, Daytona Beach, and Volusia County — from $499, with Website Care after launch."
+        description="Starter, Core, and Pro website packages for local businesses across Volusia, Flagler, and Brevard counties — from $499, with Website Care after launch."
         canonical="https://newlvlstudio.com/packages"
         jsonLd={{
           '@context': 'https://schema.org',
@@ -193,11 +193,11 @@ export default function Packages() {
           </h1>
 
           <p className="hero-sub">
-            Premium websites for businesses in Port Orange, Daytona Beach, Volusia County, and Central Florida
+            Premium websites for businesses in Port Orange and across Volusia, Flagler, and Brevard counties
             — built to convert visitors into real customer inquiries.
           </p>
 
-          <p className="hero-local">Port Orange • Daytona Beach • Volusia County • Central Florida</p>
+          <p className="hero-local">Port Orange • Daytona Beach • Palm Coast • Melbourne • Volusia County • Flagler County • Brevard County • Central Florida</p>
 
           <div className="hero-ctas">
             <Link to="/contact/" className="hero-cta-primary">
@@ -217,7 +217,7 @@ export default function Packages() {
             Packages built for businesses ready to make a stronger first impression online.
           </h2>
           <p className="pkg-overview-sub">
-            Websites, brand-aligned design, and launch support — built for local businesses in Port Orange, Daytona Beach, and Volusia County.
+            Websites, brand-aligned design, and launch support — built for local businesses across Volusia, Flagler, and Brevard counties.
           </p>
         </div>
       </section>

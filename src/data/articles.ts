@@ -1483,7 +1483,7 @@ New Level Design Studio produces visual starter packs and custom visual work for
     author: 'Michael Vail',
     excerpt: 'In Volusia County real estate, agents who stand out visually get more calls, more referrals, and more listings. Your visuals are doing the selling before you are.',
     body: `
-Florida real estate moves fast. In Volusia County — Daytona Beach, Port Orange, Ormond Beach, Palm Coast — inventory turns over quickly, buyer competition is real, and agents who stand out visually get more calls, more referrals, and more listings.
+Florida real estate moves fast. In Volusia and Flagler counties — Daytona Beach, Port Orange, Ormond Beach, Palm Coast — inventory turns over quickly, buyer competition is real, and agents who stand out visually get more calls, more referrals, and more listings.
 
 The agents who are winning right now aren't just the ones with the most experience or the best market knowledge. They're the ones who look the most professional at every touchpoint: the listing photos, the social ads, the farming mailers, the Google Business profile, the personal brand page. In a market where buyers and sellers are forming opinions about you before they ever pick up the phone, your visuals are doing the selling before you are.
 

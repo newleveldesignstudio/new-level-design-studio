@@ -1,6 +1,6 @@
 # New Level Design Studio
 
-New Level Design Studio (NLDS) is a founder-led design studio based in Port Orange, Florida. It builds premium websites, brand direction, and ongoing website care for local businesses across Volusia County and Central Florida.
+New Level Design Studio (NLDS) is a founder-led design studio based in Port Orange, Florida. It builds premium websites, brand direction, and ongoing website care for local businesses across Volusia, Flagler, and Brevard counties and Central Florida.
 
 ## Business
 
@@ -19,8 +19,14 @@ New Level Design Studio (NLDS) is a founder-led design studio based in Port Oran
 - Daytona Beach, FL
 - Ormond Beach, FL
 - New Smyrna Beach, FL
+- Palm Coast, FL
+- Melbourne, FL
 - Volusia County, FL
+- Flagler County, FL
+- Brevard County, FL
 - Central Florida
+
+Port Orange, FL is the only physical business location; the other places listed are areas NLDS serves.
 
 ## Services
 

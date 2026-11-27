@@ -37,7 +37,11 @@ const serviceSchema: Record<string, unknown> = {
     'Daytona Beach',
     'Ormond Beach',
     'New Smyrna Beach',
+    'Palm Coast',
+    'Melbourne',
     'Volusia County',
+    'Flagler County',
+    'Brevard County',
     'Central Florida',
   ],
   offers: {

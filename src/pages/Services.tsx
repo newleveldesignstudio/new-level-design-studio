@@ -65,7 +65,7 @@ export default function Services() {
     <div>
       <SEO
         title="Website Design & Brand Support Services | NLDS"
-        description="Website design, redesign, care, brand direction, and copy & visual support for local businesses in Port Orange, Daytona Beach, and Volusia County."
+        description="Website design, redesign, care, brand direction, and copy & visual support for local businesses across Volusia, Flagler, and Brevard counties."
         canonical="https://newlvlstudio.com/services"
         jsonLd={[
           localBusinessSchema(),
@@ -93,7 +93,11 @@ export default function Services() {
                   'Daytona Beach',
                   'Ormond Beach',
                   'New Smyrna Beach',
+                  'Palm Coast',
+                  'Melbourne',
                   'Volusia County',
+                  'Flagler County',
+                  'Brevard County',
                   'Central Florida',
                 ],
               },
@@ -306,7 +310,7 @@ export default function Services() {
             className="font-serif mt-4"
             style={{ fontSize: 'clamp(1.75rem, 3.5vw, 2.5rem)', color: 'var(--charcoal)', lineHeight: 1.15 }}
           >
-            Local Businesses Across Volusia County
+            Local Businesses Across Volusia, Flagler, and Brevard Counties
           </h2>
           <div ref={industriesRef} className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-12">
             {industries.map((industry, i) => (
@@ -378,7 +382,7 @@ export default function Services() {
               },
               {
                 label: 'Built for local business',
-                desc: 'NLDS specializes in local service businesses across Port Orange, Daytona Beach, and Volusia County — not SaaS apps, national brands, or mass-market campaigns.',
+                desc: 'NLDS specializes in local service businesses across Volusia, Flagler, and Brevard counties — not SaaS apps, national brands, or mass-market campaigns.',
               },
             ].map((item, i) => (
               <div key={i} style={{ borderTop: '1px solid var(--silver-grey)', paddingTop: 24 }}>
@@ -436,7 +440,7 @@ export default function Services() {
               },
               {
                 title: 'Mobile-First Layout',
-                desc: 'Most local customers in Port Orange, Daytona Beach, and Volusia County search on their phones. A poor mobile experience loses the inquiry before it starts.',
+                desc: 'Most local customers across Volusia, Flagler, and Brevard counties search on their phones. A poor mobile experience loses the inquiry before it starts.',
               },
               {
                 title: 'Conversion Paths',

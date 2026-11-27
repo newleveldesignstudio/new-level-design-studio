@@ -459,7 +459,7 @@ export default function Works() {
     <div>
       <SEO
         title="Selected Website Work | NLDS"
-        description="Real client work, concept builds, and industry demos of website strategy, design, and conversion structure for local businesses in Port Orange, Daytona Beach, and Volusia County."
+        description="Real client work, concept builds, and industry demos of website strategy, design, and conversion structure for local businesses across Volusia, Flagler, and Brevard counties."
         canonical="https://newlvlstudio.com/works"
         jsonLd={breadcrumbSchema([{ name: 'Home', url: 'https://newlvlstudio.com/' }, { name: 'Work', url: 'https://newlvlstudio.com/works/' }])}
       />

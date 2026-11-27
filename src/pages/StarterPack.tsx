@@ -238,8 +238,8 @@ export default function StarterPack() {
               sell sheet, and square social post.
             </p>
             <p className="starter-hero-location">
-              Built for local businesses in Port Orange, Daytona Beach, Volusia
-              County, and Central Florida.
+              Built for local businesses in Port Orange and across Volusia, Flagler,
+              and Brevard counties.
             </p>
             <div className="starter-hero-ctas">
               <Link to="/contact/?service=visual-starter-pack" className="btn-primary">

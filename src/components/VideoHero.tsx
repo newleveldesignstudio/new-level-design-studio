@@ -36,7 +36,10 @@ export default function VideoHero() {
       </video>
       <div className="vh-overlay" />
       <div className="vh-content">
-        <p className="vh-eyebrow">Port Orange &nbsp;·&nbsp; Volusia &nbsp;·&nbsp; Flagler &nbsp;·&nbsp; Brevard</p>
+        <p className="vh-eyebrow">
+          <span>Based in Port Orange, FL</span>
+          <span>Serving Volusia &nbsp;·&nbsp; Flagler &nbsp;·&nbsp; Brevard</span>
+        </p>
         <h1 className="vh-headline">Better Systems for Winning Local Business.</h1>
         <p className="vh-body">
           NLDS builds websites, lead-response systems, and practical workflows that help local businesses attract customers, respond faster, and reduce repetitive work.

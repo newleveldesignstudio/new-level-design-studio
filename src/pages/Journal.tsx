@@ -160,7 +160,7 @@ export default function Journal() {
     <div>
       <SEO
         title="Notes on Local Business Web Design | New Level Design Studio"
-        description="Articles on website strategy, local visibility, first impressions, and website trust for local businesses in Port Orange, Daytona Beach, and Volusia County."
+        description="Articles on website strategy, local visibility, first impressions, and website trust for local businesses across Volusia, Flagler, and Brevard counties."
         canonical="https://newlvlstudio.com/journal"
         jsonLd={{
           '@context': 'https://schema.org',
@@ -208,8 +208,8 @@ export default function Journal() {
             }}
           >
             Practical articles on website strategy, local visibility, first impressions,
-            and website trust — written for local businesses across Port Orange,
-            Daytona Beach, and Volusia County.
+            and website trust — written for local businesses across Volusia,
+            Flagler, and Brevard counties.
           </p>
           <div className="mt-16">
             <SectionDivider />

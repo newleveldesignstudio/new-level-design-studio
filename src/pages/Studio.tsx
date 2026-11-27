@@ -178,8 +178,8 @@ export default function Studio() {
             variants={shouldReduceMotion ? undefined : fadeUp}
           >
             New Level Design Studio is based in Port Orange, Florida. We build premium websites,
-            clear brand direction, and supporting content for local businesses across Volusia
-            County and Central Florida.
+            clear brand direction, and supporting content for local businesses across Volusia,
+            Flagler, and Brevard counties and Central Florida.
           </motion.p>
         </motion.div>
 
@@ -214,8 +214,8 @@ export default function Studio() {
                 className="font-sans mt-6"
                 style={{ fontSize: '1rem', color: 'var(--muted-text)', lineHeight: 1.6 }}
               >
-                New Level Design Studio was built to help local businesses in Port Orange, Daytona
-                Beach, and across Volusia County look as professional online as they are in person.
+                New Level Design Studio was built to help local businesses in Port Orange and
+                across Volusia, Flagler, and Brevard counties look as professional online as they are in person.
                 We combine clean design, sharp content, and strategic thinking to create websites
                 and visuals that earn trust from the first impression.
               </p>
@@ -403,7 +403,7 @@ export default function Studio() {
               className="font-serif"
               style={{ fontSize: 'clamp(1.75rem, 3.5vw, 2.5rem)', color: 'var(--charcoal)', lineHeight: 1.15 }}
             >
-              Built for Businesses in Port Orange, Daytona Beach, and Volusia County
+              Built for Businesses in Port Orange and Across Volusia, Flagler, and Brevard Counties
             </h2>
             <p
               className="font-sans"
@@ -507,7 +507,7 @@ export default function Studio() {
       {/* 10. Final CTA */}
       <FinalCTA
         heading="Ready to Build a Stronger Online Presence?"
-        body="We work with local businesses across Port Orange, Daytona Beach, and Volusia County. Tell us what you are building and we will show you what is possible."
+        body="We work with local businesses across Volusia, Flagler, and Brevard counties. Tell us what you are building and we will show you what is possible."
         buttonText="Request a Free Website Review"
         buttonTo="/contact/"
       />

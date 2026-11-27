@@ -341,7 +341,7 @@ export default function WorkVolusiaLegalGroup() {
 
       <FinalCTA
         heading="Want This for Your Business?"
-        body="New Level Design Studio builds websites for local professional-services businesses across Port Orange, Daytona Beach, and Volusia County. Tell us what you need."
+        body="New Level Design Studio builds websites for local professional-services businesses across Volusia, Flagler, and Brevard counties. Tell us what you need."
         buttonText="Discuss Your Website"
         buttonTo="/contact/"
       />

@@ -20,13 +20,17 @@ This document provides a structured, AI-readable summary of the public content o
 
 ## Service Area
 
-Primary market: Port Orange, FL
+Primary market: Port Orange, FL (the only physical business location)
 
 Extended service area:
 - Daytona Beach, FL
 - Ormond Beach, FL
 - New Smyrna Beach, FL
+- Palm Coast, FL
+- Melbourne, FL
 - Volusia County, FL
+- Flagler County, FL
+- Brevard County, FL
 - Central Florida (broader)
 - Select remote clients accepted
 

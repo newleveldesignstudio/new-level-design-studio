@@ -83,7 +83,7 @@ export default function SEO({
  * decision (2026-07-06), not a missing-SEO defect. Use areaServed,
  * locality, region, and service-area signals instead.
  */
-export function localBusinessSchema(overrides: Record<string, unknown> = {}): Record<string, unknown> {
+export function localBusinessSchema(): Record<string, unknown> {
   return {
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
@@ -95,13 +95,17 @@ export function localBusinessSchema(overrides: Record<string, unknown> = {}): Re
     email: 'michael@newlvlstudio.com',
     slogan: 'Raise the Standard.',
     description:
-      'Premium websites, Website Redesign, Website Care, Brand Direction, and Website Copy & Visual Support for local businesses across Port Orange, Daytona Beach, Volusia County, and Central Florida.',
+      'Premium websites, Website Redesign, Website Care, Brand Direction, and Website Copy & Visual Support for local businesses across Volusia, Flagler, and Brevard counties, from a Port Orange, Florida studio.',
     areaServed: [
       'Port Orange',
       'Daytona Beach',
       'Ormond Beach',
       'New Smyrna Beach',
+      'Palm Coast',
+      'Melbourne',
       'Volusia County',
+      'Flagler County',
+      'Brevard County',
       'Central Florida',
     ],
     knowsAbout: [
@@ -182,7 +186,6 @@ export function localBusinessSchema(overrides: Record<string, unknown> = {}): Re
       name: 'Michael Vail',
       url: 'https://newlvlstudio.com/michael-vail/',
     },
-    ...overrides,
   };
 }
 

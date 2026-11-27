@@ -99,7 +99,7 @@ const serviceSchema: Record<string, unknown> = {
   description:
     'Practical workflows for local businesses, starting with a Lead Response System: lead intake, routing, notifications, follow-up, logging, and escalation around the tools a business already uses.',
   provider: { '@id': 'https://newlvlstudio.com/#business' },
-  areaServed: ['Port Orange', 'Daytona Beach', 'Ormond Beach', 'New Smyrna Beach', 'Volusia County', 'Central Florida'],
+  areaServed: ['Port Orange', 'Daytona Beach', 'Ormond Beach', 'New Smyrna Beach', 'Palm Coast', 'Melbourne', 'Volusia County', 'Flagler County', 'Brevard County', 'Central Florida'],
 };
 
 // Before/after lead flow: stacked step boxes joined by a thin connector. Static on purpose (no animation).

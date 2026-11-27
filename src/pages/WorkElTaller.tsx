@@ -252,7 +252,7 @@ export default function WorkElTaller() {
 
       <FinalCTA
         heading="Want This for Your Restaurant?"
-        body="New Level Design Studio builds websites for local restaurants across Port Orange, Daytona Beach, and Volusia County. Tell us what you need."
+        body="New Level Design Studio builds websites for local restaurants across Volusia, Flagler, and Brevard counties. Tell us what you need."
         buttonText="Discuss Your Website"
         buttonTo="/contact/"
       />
