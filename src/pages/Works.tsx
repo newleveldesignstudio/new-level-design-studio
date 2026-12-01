@@ -347,6 +347,8 @@ const projects: WorkProject[] = [
     classification: 'Concept Build',
     demonstrates: 'Explores a more premium digital presence for a luxury coastal real estate brand.',
     slug: 'aureline-estates',
+    demoUrl: 'https://harmonious-sorbet-38230a.netlify.app',
+    demoLabel: 'View Concept Website',
     ctaLabel: 'View Case Study →',
   },
   {

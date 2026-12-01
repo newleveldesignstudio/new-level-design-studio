@@ -6,6 +6,8 @@ import RelatedProjects from '@/components/RelatedProjects';
 import ConceptDisclosure from '@/components/ConceptDisclosure';
 import WorkDemonstrates from '@/components/WorkDemonstrates';
 
+const DEMO_URL = 'https://harmonious-sorbet-38230a.netlify.app';
+
 export default function WorkAurelineEstates() {
   return (
     <div>
@@ -67,11 +69,11 @@ export default function WorkAurelineEstates() {
 
             <ConceptDisclosure />
 
-            {/* No public demo link: the concept site currently lives only on an
-                unbranded Netlify URL, which undercuts the premium positioning.
-                Re-add a demo CTA once a clean branded URL exists. */}
             <div className="flex flex-wrap items-center gap-4 mt-8">
-              <a href="#case-study" className="btn-primary">
+              <a href={DEMO_URL} target="_blank" rel="noopener noreferrer" className="btn-primary">
+                View Concept Website →
+              </a>
+              <a href="#case-study" className="btn-secondary">
                 View Case Study →
               </a>
             </div>
@@ -164,6 +166,25 @@ export default function WorkAurelineEstates() {
                       <li key={item} style={{ color: 'var(--muted-text)' }}>— {item}</li>
                     ))}
                   </ul>
+                </div>
+
+                <div style={{ borderTop: '1px solid var(--border-color)', paddingTop: 24, marginBottom: 32 }}>
+                  <p className="eyebrow" style={{ marginBottom: 8 }}>Concept Website</p>
+                  <a
+                    href={DEMO_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-sans"
+                    style={{
+                      fontSize: '0.875rem',
+                      color: 'var(--charcoal)',
+                      textDecoration: 'none',
+                      borderBottom: '1px solid var(--border-color)',
+                      paddingBottom: 2,
+                    }}
+                  >
+                    harmonious-sorbet-38230a.netlify.app →
+                  </a>
                 </div>
 
                 <div style={{ borderTop: '1px solid var(--border-color)', paddingTop: 24 }}>
